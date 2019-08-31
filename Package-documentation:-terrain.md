@@ -1,12 +1,11 @@
-# Package documentation: terrain
 The terrain package contains functions necessary for analyzing map data to identify choke points, split the map into logical zones, create potential fields etc.
 
-## Modules:
+# Modules:
 * potential.py
 * terrain_analysis.py
 * zone.py
 
-## potential.py
+# potential.py
 Contains implementation of potential functions.
 
 ### view_potential(potential, plot_type='colorgraded'):
@@ -43,7 +42,7 @@ Shaping Parameters:
 ### distance_transform(map_data, max_depth=6):
 distance_transform(map_data) achieves exactly the same thing as manhattan at less than 1% of the time. Requires scipy however.
 
-## terrain_analysis.py
+# terrain_analysis.py
 Implements the TerrainAnalyzer class that identifies choke points and splits the map into logical zones.
 
 ### TerrainAnalyzer.view_terrain(self, grid=True, gates=True, graph=True):
@@ -65,7 +64,7 @@ TerrainAnalyzer.view_terrain() displays the map split into logical zones.
 * TerrainAnalyzer.zones: List of zone type objects. See zone.py below.
 * TerrainAnalyzer.gate_points: List of points at the boundaries to zones.
 
-## zone.py
+# zone.py
 Implements Zone type objects for the TerrainAnalyzer.
 
 ### Zone.update_center():
